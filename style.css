@@ -1,0 +1,335 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #ecebea;
+  color: #100f0f;
+}
+
+.container {
+  width: min(90%, 1100px);
+  margin: 0 auto;
+}
+
+.header {
+  background-color: #100f0f;
+  color: white;
+  padding: 20px 0;
+}
+
+.header {
+  text-align: center;
+  justify-content: space-between;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 1rem;
+}
+
+.hero {
+  background-color: #ecebea;
+  margin: 0;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  margin-bottom: 25px;
+}
+
+.button {
+  display: inline-block;
+  background-color: #100f0f;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background-color: #9d9d9e;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.footer {
+  background-color: #9d9d9e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer nav {
+  color: #100f0f;
+  padding-bottom: 2rem;
+}
+
+.footer a {
+  color: white;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobil */
+@media (max-width: 600px) {
+  .header .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero {
+    padding: 40px 20px;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.header .logo {
+  text-align: center;
+  margin: 0;
+  padding-top: 0.1rem;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.card h3 {
+  text-align: center;
+}
+
+.card h4 {
+  text-align: center;
+  padding-top: 1rem;
+}
+
+.card p {
+  text-align: center;
+  padding-bottom: 1rem;
+}
+
+.kontakt h3 {
+  text-align: center;
+}
+
+.kontakt h4 {
+  text-align: center;
+}
+
+.kort iframe {
+  width: 100%;
+  max-width: 600px;
+  display: block;
+  margin: 0 auto;
+}
+
+.kort p {
+  text-align: center;
+  padding-bottom: 1rem;
+}
+
+.kort h3 {
+  text-align: center;
+}
+
+.kort h4 {
+  text-align: center;
+  padding-top: 1rem;
+}
+
+.hero {
+  background-image: url("img/hero-saturn-2.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  min-height: 500px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+
+  color: white;
+  text-align: left;
+  padding-left: 4rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.card {
+  background: #9d9d9e;
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.card iframe {
+  width: 100%;
+  height: 300px;
+  border: 0;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+h1 {
+  padding-top: 1rem;
+}
+
+.logo {
+  width: 150px;
+  height: auto;
+}
+
+@font-face {
+  font-family: brødtekst;
+  src: url("../fonts/OpenSans-VariableFont_wdth\,wght.woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: overskrift;
+  src: url("../fonts/OpenSans-VariableFont_wdth\,wght.woff2");
+  font-weight: 600;
+  font-style: normal;
+}
+
+p {
+  font-family: brødtekst;
+}
+
+h1 {
+  font-family: overskrift;
+}
+
+h2 {
+  font-family: overskrift;
+}
+
+h3 {
+  font-family: overskrift;
+  margin-bottom: 2rem;
+}
+
+h4 {
+  font-family: overskrift;
+}
+
+a {
+  font-family: brødtekst;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+  text-align: center;
+}
+
+.kontakt {
+  text-align: center;
+  margin-left: 0;
+  margin-top: 1rem;
+}
+
+article {
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  margin-bottom: -1.5rem;
+  font-size: 4rem;
+}
+
+.hero h2 {
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+p {
+  margin-bottom: -0.5rem;
+}
+
+.om-os p {
+  margin-left: 2rem;
+}
+
+.om-os h1 {
+  margin-left: 2rem;
+}
+
+.menu h1 {
+  margin-left: 2rem;
+}
+
+.menu p {
+  margin-left: 2rem;
+}
